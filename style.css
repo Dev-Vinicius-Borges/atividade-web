@@ -5,8 +5,7 @@
   font-family: Arial, sans-serif;
 }
 
-/* Centraliza na tela
-O vh significa "viewport height" (altura da tela visível).
+/* O vh significa "viewport height" (altura da tela visível).
 O que significa height: 100vh?
 Isso faz com que o body ocupe 100% da altura da tela. */
 
@@ -86,3 +85,33 @@ p a {
 p a:hover {
   text-decoration: underline;
 }
+
+div p .inicio {
+  color: red;
+}
+
+.verde {
+  margin-top: 20px;
+  color: green;
+}
+
+.roxo {
+  color: blueviolet;
+}
+/* 
+Estiliza somente os elementos com a classe .inicio
+Se estiverem dentro de um <p>
+Que por sua vez esteja dentro de uma <div> */
+
+p a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+/* <p>
+  <a href="#">Este link será estilizado</a>
+</p>
+
+
+<a href="#">Este link NÃO será estilizado</a>
+<p>Texto normal</p> */
