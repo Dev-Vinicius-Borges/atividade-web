@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cadastro</title>
+        <link rel="stylesheet" href="./assets/styles/cadastro.css">
+    </head>
+    <body>
+        <main class="container">
+            <div class="card">
+                <h1>Crie sua conta</h1>
+                <form action>
+                    <div class="col">
+                        <div class="w-100">
+                            <input type="text" name="nome"
+                                placeholder="Digite seu nome...">
+                            <input type="email" name="email"
+                                placeholder="Digite seu email">
+                        </div>
+                        <div class="w-100">
+                            <input type="password" name="senha"
+                                placeholder="Digite sua senha">
+                            <input type="password" name="confirmacao-senha"
+                                placeholder="Digite a confirmação da senha">
+                        </div>
+                    </div>
+                    <input type="number" name="idade"
+                        placeholder="Digite sua idade">
+                    <select name="genero" id="genero">
+                        <option value="null">Informe sua identidade de
+                            gênero</option>
+                        <option value="M">Masculino</option>
+                        <option value="F">Feminino</option>
+                        <option value="NB">Não-binário</option>
+                    </select>
+                    <div class="endereco">
+                        <input type="text" name="rua"
+                            placeholder="Digite a rua onde mora">
+                        <input type="text" name="numero"
+                            placeholder="Digite o número da casa">
+                    </div>
+                    <input type="text" name="cidade"
+                        placeholder="Digite a sua cidade">
+                    <input type="text" name="estado"
+                        placeholder="Digite o seu estado">
+                    <input type="text" name="telefone"
+                        placeholder="Digite seu telefone">
+                    <input type="submit" placeholder="Enviar">
+                </form>
+                <p>Já possue uma conta? <a href="./index.html">Cadastrar</a></p>
+                <p>Não tem uma conta? <a href="./index.html">Entrar</a></p>
+            </div>
+        </main>
+    </body>
+</html>
